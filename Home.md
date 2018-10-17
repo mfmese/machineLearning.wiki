@@ -7,6 +7,9 @@
 # Terimler?
 ## Makina öğrenmesi tipleri
 * Tahmin edilebilir (Predictive) (Supervised learning) olmalıdır - geleceğe yönelik tahminlerde bulunmak. (kalp hastalığı veya diyabet gibi hastalıklara ait tahminler gibi)
+* * y = g(x) : inputs (predictors, independen variable) , outputs (responses, depended variable)   
+* * örn: spam detector: kullanıcının mail kutusu dolmadan önce spamleri filtreler. 
+* * örn: el yazısı digit tanımlayıcı: 
 * Açıklayıcı (Descriptive) (Unsupervised learning) olmalıdır - geçmişe yönelik data analiz edilerek anlamlı bilgiler elde edilmesi.
 * Makine öğrenmesi ve İstatistik karşılaştırması
 * * network, graphs- model
